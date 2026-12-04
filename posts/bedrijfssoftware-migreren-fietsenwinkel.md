@@ -2,80 +2,175 @@
 title: "Bedrijfssoftware migreren als fietsenwinkel: 3 valkuilen"
 slug: bedrijfssoftware-migreren-fietsenwinkel
 date: "2026-07-06"
-excerpt: "Overstappen van bedrijfssoftware als fietsenwinkel: welke drie datasets mee moeten, welke valkuilen bijna elke winkel raken en hoe je zonder chaos migreert."
-authorSlug: "tim-van-der-lee"
+excerpt: "Overstappen naar nieuwe fietswerkplaats software? Welke 3 datasets mee moeten, de 3 valkuilen bij de migratie en een planning van 6 weken."
 image: "/images/blog/bedrijfssoftware-migreren-fietsenwinkel.jpg"
-tags: ["Automatisering", "Software"]
+authorSlug: "tim-van-der-lee"
+tags: ["Software", "Werkbon", "Voorraad"]
 cluster: "automatisering"
+updated: "2026-12-04"
 ---
 
-Vraag drie systemen in je winkel hoeveel banden je op voorraad hebt en je krijgt drie antwoorden. De kassa zegt twaalf, de Excel van de werkplaats zegt negen, en in de ordner met werkbonnen zit nog een reparatie waar er twee voor gereserveerd zijn. Precies op zo'n avond besluiten de meeste fietsenmakers dat het tijd is voor een systeem dat alles in een keer bijhoudt.
+Vraag drie systemen in je winkel hoeveel 28 inch binnenbanden er liggen en je krijgt drie antwoorden. De kassa zegt 12, de Excel van de werkplaats zegt 9 en in de ordner met werkbonnen staat nog een reparatie waar er 2 voor gereserveerd zijn. Op zo'n avond besluiten de meeste fietsenmakers dat er één pakket moet komen dat kassa, werkplaats en voorraad samen bijhoudt.
 
-En dan komt de echte vraag: hoe krijg je jaren aan klanten, reparaties en voorraad heelhuids van het oude naar het nieuwe systeem? Bij een fietsenwinkel verhuizen er namelijk drie datasets tegelijk, niet een. Wie er een vergeet, staat in september een klant aan de balie uit te leggen waarom de servicegeschiedenis van zijn e-bike weg is. In dit artikel: de drie datasets, de drie valkuilen en de aanpak die werkt. Wil je dat het nieuwe systeem daarna ook echt werk uit handen neemt, kijk dan hoe [workflow automatisering voor fietsenmakers](/automatisering) en een [crm voor fietsenmakers](/crm) samen dat ene systeem vormen waar alles in leeft.
+Dan komt de vraag waar het om draait: hoe krijg je jaren aan klanten, reparaties en voorraad heelhuids in je nieuwe fietswerkplaats software? Bij een fietsenwinkel verhuizen 3 datasets tegelijk. Wie er 1 vergeet, staat in september aan de balie uit te leggen waarom de servicegeschiedenis van een e-bike weg is. Wil je dat het nieuwe systeem daarna ook werk uit handen neemt, kijk dan hoe [workflow automatisering voor fietsenmakers](/automatisering) en een [crm voor fietsenmakers](/crm) samen het ene systeem vormen waar klant, fiets en werkbon bij elkaar staan.
 
 **In het kort:**
 
-- Bij een fietsenwinkel verhuizen drie datasets: klanten met fietshistorie, de werkplaats-agenda met werkbonnen, en je voorraad met artikelbestand.
-- De grootste fout is alleen de kassa-omzet exporteren en de servicegeschiedenis per fiets vergeten.
-- Migreer nooit midden in het voorjaarsseizoen: plan de overstap in oktober tot februari.
-- Een proefimport van vijftig artikelen en tien klanten voorkomt dat je een vervuild bestand meeneemt.
+- Er verhuizen 3 datasets: klanten met de historie per fiets, de werkplaatsagenda met werkbonnen en je voorraad met het artikelbestand.
+- De grootste fout is alleen de kassa-omzet exporteren en de reparatieregels per fiets vergeten.
+- Stap niet over tussen maart en juni. Plan de migratie tussen oktober en februari en reken op 4 tot 6 weken.
+- Een proefimport van 50 artikelen en 10 klanten laat zien of prijzen, btw en voorraad goed overkomen.
+- Houd je oude pakket op alleen-lezen tot alle exports binnen zijn, en sluit met je nieuwe leverancier een verwerkersovereenkomst.
 
 ## De drie datasets die mee moeten
 
-Software wisselen voelt als een grote klus, maar het wordt overzichtelijk zodra je het opknipt in de drie soorten data die je winkel draaiend houden.
+Een softwarewissel wordt overzichtelijk zodra je hem opknipt in de 3 soorten data die je winkel draaiend houden. Elke dataset heeft een eigen moment in de planning.
 
-### 1. Klanten en hun fietshistorie
+### 1. Klanten en de historie per fiets
 
-Dit is de dataset waar je omzet in zit. Niet alleen namen en telefoonnummers, maar vooral: welke fiets rijdt deze klant, wanneer was de laatste servicebeurt, welke onderdelen zijn toen vervangen. Een [crm systeem voor fietsenmakers](/crm) hangt die historie aan de fiets zelf, zodat je bij elke telefoontje meteen ziet wat er speelt. Exporteer daarom niet alleen je klantenlijst maar ook de gekoppelde reparatiehistorie, anders begin je met een adresboek in plaats van een klantenbestand.
+Hier zit je omzet van volgend jaar. Niet alleen naam, telefoonnummer en e-mailadres, maar vooral: welke fiets rijdt deze klant, wat is het framenummer, wanneer was de laatste beurt en welke onderdelen zijn toen vervangen. Bij een e-bike komen daar de serienummers van accu en motor bij. Een gezin met 4 fietsen hoort 1 klantkaart te hebben met 4 fietsen eraan. Exporteer dus niet alleen je klantenlijst, maar ook de reparatiehistorie die eraan vastzit. Anders begin je met een adresboek in plaats van een klantenbestand.
 
-### 2. De werkplaats-agenda en werkbonnen
+### 2. De werkplaatsagenda en werkbonnen
 
-Openstaande reparaties, geplande servicebeurten, gereserveerde onderdelen. Deze dataset is klein maar levend: er verandert elke dag iets. Daarom migreer je hem als laatste, vlak voor de overstapdatum. Werk je nog met papieren bonnen, dan is de overstap meteen het moment om dat te digitaliseren, zoals we eerder beschreven in [werkbonnen van papier naar digitaal](/blog/werkbon-administratie-fietswerkplaats-papier-naar-digitaal).
+Openstaande reparaties, geplande beurten, gereserveerde onderdelen en aanbetalingen. Deze dataset is klein maar verandert elke dag, daarom zet je hem als laatste over, 1 of 2 dagen voor de overstap. Werk je nog met papieren bonnen, dan is dit het moment om je [werkbonnen van papier naar digitaal](/blog/werkbon-administratie-fietswerkplaats-papier-naar-digitaal) te brengen. Zo begin je als fietsenmaker in je nieuwe reparatie software niet met twee soorten bonnen naast elkaar.
 
 ### 3. Voorraad en artikelbestand
 
-![Fietsenmaker scant onderdelen in de werkplaats voor de voorraadtelling](/images/blog/bedrijfssoftware-migreren-fietsenwinkel-2.jpg)
+Banden, kettingen, cassettes, remblokken en accessoires: je artikelbestand is het grootste bestand en vaak het rommeligste. Leveranciers wisselden, artikelnummers veranderden en ergens staan 3 regels voor dezelfde binnenband. Deze 6 velden heb je minimaal nodig: artikelnummer of EAN, omschrijving, inkoopprijs, verkoopprijs, btw-tarief en de getelde voorraad. Vraag je nieuwe leverancier om het importsjabloon voordat je exporteert, dan weet je welke kolommen je moet aanleveren.
 
-Banden, kettingen, cassettes, accessoires: je artikelbestand is in de meeste winkels het grootste en meest vervuilde bestand. Leveranciers wisselden, artikelnummers veranderden, en ergens staan nog drie regels voor dezelfde binnenband. Welke velden je minimaal nodig hebt: artikelnummer, omschrijving, inkoopprijs, verkoopprijs, btw-tarief en actuele voorraadstand. Vraag je nieuwe leverancier om een importsjabloon voordat je gaat exporteren, dan weet je precies wat je moet aanleveren.
+Per dataset ziet de verdeling er zo uit:
+
+| Dataset | Neem mee | Archief volstaat |
+|---|---|---|
+| Klanten | Contact, fietsen, framenummer | Oude mailinglijsten |
+| Werkbonnen | Open bonnen, historie | Verlopen prijsopgaven |
+| Voorraad | Getelde stand, prijs, btw | 2 jaar niet verkocht |
+| Financieel | Open facturen | Omzet en grootboek |
 
 ## Valkuil 1: je exporteert alleen de kassa-omzet
 
-De kassa is het zichtbaarste systeem, dus daar begint iedereen. Maar omzetcijfers zijn juist het minst waardevol om mee te nemen: die staan ook in je boekhouding, en de <a href="https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/zakelijk/administratie/administratie_opzetten/hoe_lang_moet_u_uw_administratie_bewaren" target="_blank" rel="noopener">bewaarplicht van 7 jaar</a> dek je af met een archief-export als PDF. Wat je niet terugkoopt met geld: de servicegeschiedenis per klant en per fiets. Check dus per systeem, ook bij pakketten als <a href="https://www.lightspeedhq.nl" rel="nofollow">Lightspeed</a> of <a href="https://www.cyclesoftware.nl" rel="nofollow">CycleSoftware</a>, of je naast verkoopregels ook klantkaarten en reparatieregels kunt exporteren: die horen straks thuis in je [klantbeheer software voor fietsenmakers](/crm). Kan je huidige leverancier dat niet, vraag dan om een volledige data-dump zolang je account nog actief is.
+De kassa is het zichtbaarste systeem, dus daar begint bijna iedereen. Maar omzetcijfers zijn het minst waardevol om over te zetten: ze staan ook in je boekhouding. Voor je basisgegevens, zoals grootboek, in- en verkoopadministratie en voorraadadministratie, geldt een [bewaarplicht van 7 jaar](https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/zakelijk/ondernemen/administratie/hoelang-moet-u-gegevens-bewaren). Volgens [Ondernemersplein](https://ondernemersplein.overheid.nl/wetten-en-regels/administratie-bijhouden-en-bewaren/) geldt die plicht ook voor computerprogramma's en bestanden: ze moeten bij een controle bruikbaar zijn. Dat dek je af met een archiefexport als PDF en CSV die je ook zonder het oude pakket kunt openen. Laat je boekhouder bevestigen dat die export bij een controle volstaat, en spreek af wie het archief bewaart. Wat je niet terugkoopt: de servicegeschiedenis per klant en per fiets.
+
+### Vraag deze 4 exports op zolang je account actief is
+
+1. Klantkaarten met alle fietsen en framenummers.
+2. Reparatieregels per werkbon: datum, arbeid en onderdelen.
+3. Het artikelbestand met leveranciersnummers en voorraadstand.
+4. Openstaande werkbonnen, aanbetalingen en bestellingen bij leveranciers.
+
+Check dit per pakket, of je nu van Lightspeed, CycleSoftware of een zelfgebouwde Excel komt: kun je naast verkoopregels ook klantkaarten en reparatieregels exporteren? Lukt dat niet via het menu, vraag je huidige leverancier dan om een volledige data-dump zolang je account nog actief is. Die regels horen straks aan de fiets in je klantbeheer te hangen.
+
+### Voorbeeld: de e-bike zonder verleden
+
+Stel: in september komt een vaste klant binnen met een e-bike die onderweg twee keer uitviel. In je oude systeem stond dat je 14 maanden geleden de motorsoftware hebt bijgewerkt, de ketting en cassette hebt vervangen en bij 2 eerdere beurten noteerde dat de accu afwijkend laadde. Zonder die 3 regels begin je opnieuw met de diagnose en vraagt de klant waarom je dat niet meer weet. Met de historie aan de fiets zie je bij het eerste telefoontje wat er speelt, nog voor de fiets op de standaard staat.
 
 ## Valkuil 2: je stapt over midden in het voorjaar
 
-Van maart tot juni staat elke fietsenwerkplaats vol. Precies dan wisselen van systeem betekent dat je personeel het nieuwe pakket moet leren terwijl de wachtrij groeit, en dat elke import-fout meteen een klant raakt. Plan de overstap in de stille maanden, oktober tot februari, en reken op vier tot zes weken van eerste export tot definitieve overstap. Zet in die weken je bereikbaarheid vast op automatisch: een [ai telefonist voor fietsenmakers](/voice-ai) vangt de telefoontjes op terwijl jij met de inrichting bezig bent, en je mist geen enkele aanvraag.
+Van maart tot juni staat elke fietsenwerkplaats vol. Wie dan van systeem wisselt, laat zijn monteurs een nieuw pakket leren terwijl de wachtrij groeit, en elke importfout raakt meteen een klant aan de balie. Plan de overstap in de stille maanden, oktober tot februari, en houd de weken van je eigen acties en de 2 weken rond de feestdagen vrij.
+
+### Rekenvoorbeeld: zes weken van eerste export tot overstap
+
+Rekenvoorbeeld voor een winkel met 2 monteurs en 1 kassa die begin februari wil overstappen. Je begint dan half december met de eerste export en slaat de 2 weken rond de feestdagen over:
+
+| Week | Wat je doet |
+|---|---|
+| 1 | Exports en importsjabloon |
+| 2 | Proef 50 artikelen, 10 klanten |
+| 3 | Opschonen en tellen |
+| 4 | Import klanten en artikelen |
+| 5 | 2 avonden oefenen met het team |
+| 6 | Werkbonnen over, harde overstap |
+
+Loopt het uit tot half februari, dan heb je nog 2 weken speling voor de eerste drukte in maart.
+
+### Bereikbaar blijven terwijl je inricht
+
+In die 6 weken gaat de telefoon gewoon door, en juist dan zit je met je hoofd in een importbestand. Een [ai telefonist voor fietsenmakers](/voice-ai) neemt op terwijl jij artikelen koppelt, noteert de vraag en zet een terugbelverzoek klaar. Zo blijft een aanvraag voor een beurt niet liggen omdat jij om 21.00 uur nog btw-tarieven zat te controleren.
 
 ## Valkuil 3: je vervuilde artikelbestand gaat één-op-één mee
 
-Tien jaar aan dubbele artikelnummers, oude leveranciers en spookvoorraad importeren betekent tien jaar rommel in je nieuwe systeem. Doe eerst een proefimport met vijftig artikelen en tien klanten en loop het resultaat na: kloppen de prijzen, de btw-tarieven, de voorraadstanden? Schoon daarna op voor je de volledige import draait: voeg dubbelingen samen, verwijder artikelen die je twee jaar niet verkocht en tel je echte voorraad. Ja, dat kost een paar avonden. Maar het is de enige kans die je krijgt om met een schoon bestand te starten, en het is de basis voor alles wat je daarna wilt: [klantcommunicatie automatiseren als fietsenmaker](/automatisering) werkt alleen als de data eronder klopt.
+![Valkuil 3: je vervuilde artikelbestand gaat één-op-één mee](/images/blog/bedrijfssoftware-migreren-fietsenwinkel-2.jpg)
+
+Tien jaar aan dubbele artikelnummers, oude leveranciers en spookvoorraad importeren betekent tien jaar ruis in je nieuwe systeem. Doe eerst een proefimport met 50 artikelen en 10 klanten en loop het resultaat na: kloppen prijzen, btw-tarieven en voorraadstanden, en hangen de fietsen aan de goede klant?
+
+### Rekenvoorbeeld: wat opschonen oplevert
+
+Neem een winkel met 4.000 artikelregels. Bij het opschonen blijken 300 regels dubbel, bijvoorbeeld dezelfde binnenband onder 3 leveranciersnummers, en zijn 900 artikelen al 2 jaar niet verkocht. Na samenvoegen en op inactief zetten blijven er 2.800 regels over. Dat zijn 1.200 regels minder om te importeren, te tellen en na te lopen.
+
+### Zo schoon je op in drie avonden
+
+1. Avond 1: voeg dubbelingen samen en kies per artikel 1 leveranciersnummer.
+2. Avond 2: zet artikelen die 24 maanden niet verkocht zijn op inactief in plaats van ze mee te nemen.
+3. Avond 3: tel de voorraad die je wel meeneemt, schap voor schap.
+
+Ja, dat kost een paar avonden. Het is wel de enige kans om met een schoon bestand te starten, en alles wat je daarna wilt automatiseren werkt alleen als de data eronder klopt.
+
+### Ook je klantenbestand mag kleiner
+
+Voor persoonsgegevens staat in de wet geen vaste termijn, maar je mag ze volgens de [AVG-checklist voor ondernemers](https://ondernemersplein.overheid.nl/bedrijfsvoering/juridische-zaken/privacywetgeving-avg-checklist-voor-ondernemers/) niet langer bewaren dan nodig is. Stel: je oude kassa telt 3.500 klantkaarten, waarvan 1.100 zonder bezoek in de laatste 5 jaar. Overleg met je boekhouder wat er voor de administratie bewaard moet blijven, zet dat in het archief en neem de rest niet mee naar het nieuwe systeem.
+
+## Contract en privacy: dit regel je vooraf
+
+De techniek krijgt alle aandacht, maar een overstap loopt net zo goed vast op afspraken die te laat gemaakt zijn.
+
+### Zeg je oude pakket niet te vroeg op
+
+Je wilt na de overstap nog een paar weken kunnen terugkijken in het oude systeem. Stel: je stapt begin februari over en wilt 4 weken leestoegang houden. Dan moet het contract tot begin maart lopen. Met een opzegtermijn van 3 maanden zeg je dus begin december op, niet eerder. Vraag ook na of je account na de einddatum direct dicht gaat of nog een periode alleen-lezen blijft.
+
+### Een verwerkersovereenkomst met je nieuwe leverancier
+
+Je nieuwe leverancier bewaart straks namen, telefoonnummers en adressen van je klanten voor jou. Werk je met een bedrijf dat in jouw opdracht persoonsgegevens verwerkt, dan sluit je volgens de [AVG-checklist van Ondernemersplein](https://ondernemersplein.overheid.nl/bedrijfsvoering/juridische-zaken/privacywetgeving-avg-checklist-voor-ondernemers/) een verwerkersovereenkomst. Je blijft zelf verantwoordelijk voor wat je uitbesteedt. Regel die overeenkomst voor de proefimport, want ook 10 klanten in een testomgeving zijn persoonsgegevens.
+
+### Koppelingen opnieuw aansluiten
+
+Schrijf elke koppeling op die nu draait, bijvoorbeeld je webshop, de pinterminal, je boekhouding en het portaal van je leasemaatschappij. Spreek per koppeling af wie hem op de overstapdag omzet en hoe je test dat hij werkt. Draait je webshop mee, lees dan eerst hoe je [webshop en kassa gelijk houdt](/blog/webshop-kassa-synchroon-fietsenwinkel), zodat je op dag 1 geen fiets verkoopt die al weg is.
+
+## Vragen voor je nieuwe leverancier van fietswerkplaats software
+
+Leg deze 6 vragen voor voordat je tekent. Een leverancier die er 2 niet kan beantwoorden, maakt de migratie voor jou zwaarder.
+
+1. Kan ik meerdere fietsen aan 1 klantkaart hangen, met framenummer en serienummers?
+2. Welk importsjabloon gebruik je voor klanten, artikelen en werkbonnen?
+3. Mag ik eerst een proefimport doen in een testomgeving?
+4. Doe ik de import zelf, of doet jullie team de eerste import met mij?
+5. Hoe krijg ik mijn data er later weer uit, en in welk formaat?
+6. Kan ik vooraf een verwerkersovereenkomst tekenen?
+
+Twijfel je nog welk pakket het wordt, lees dan eerst de [vergelijking van kassasystemen voor fietswinkels](/blog/beste-kassasysteem-fietswinkels-2026) en leg deze vragen naast de 2 of 3 pakketten die overblijven.
 
 ## Zo pak je de overstap aan
 
-1. **Kies je moment.** Stille maanden, geen actieweken, vier tot zes weken doorlooptijd.
-2. **Vraag exports op bij je huidige leverancier** terwijl alles nog draait: klanten met historie, artikelbestand, openstaande werkbonnen. Vraag je nieuwe leverancier om het importsjabloon. Twijfel je nog over de bestemming, lees dan eerst de [vergelijking van kassasystemen voor fietswinkels](/blog/beste-kassasysteem-fietswinkels-2026).
-3. **Draai een proefimport** met een kleine set en controleer prijzen, btw en voorraadstanden.
-4. **Schoon op en importeer volledig.** Eerst klanten en artikelen, als laatste de levende werkplaats-agenda.
-5. **Kies een harde overstapdatum.** Vanaf die dag werkt iedereen in het nieuwe systeem en gaat het oude op alleen-lezen. Controleer de eerste twee weken steekproefsgewijs of werkbonnen en voorraad kloppen.
+1. **Kies je moment.** Tussen oktober en februari, buiten je actieweken, met 4 tot 6 weken doorlooptijd.
+2. **Regel de afspraken.** Opzegdatum van het oude pakket, verwerkersovereenkomst met het nieuwe.
+3. **Vraag de exports op** terwijl alles nog draait: klanten met historie, artikelbestand en openstaande werkbonnen.
+4. **Draai een proefimport** met 50 artikelen en 10 klanten en controleer prijzen, btw en voorraad.
+5. **Schoon op en importeer volledig.** Eerst klanten en artikelen, als laatste de werkplaatsagenda.
+6. **Kies een harde overstapdatum.** Vanaf die dag werkt iedereen in het nieuwe systeem en staat het oude op alleen-lezen. Loop de eerste 2 weken elke vrijdag 10 werkbonnen en 10 artikelen na.
 
 ## Veelgestelde vragen
 
 ### Kan ik mijn voorraadtellingen zomaar meenemen?
 
-Nee, neem alleen getelde voorraad mee: een systeemstand die al jaren niet geverifieerd is, importeer je niet. Combineer de overstap met een echte telling, dan start je nieuwe systeem met cijfers die kloppen.
+Nee, neem alleen getelde voorraad mee. Een systeemstand die al jaren niet is nageteld importeer je niet. Combineer de overstap met een echte telling, dan start je nieuwe systeem met cijfers die kloppen.
 
 ### Wat doe ik met werkbonnen die openstaan tijdens de overstap?
 
-Maak de lopende reparaties zoveel mogelijk af in het oude systeem en zet alleen de bonnen over die na de overstapdatum doorlopen. Zo voorkom je dat een reparatie in twee systemen half bestaat.
+Maak de lopende reparaties zoveel mogelijk af in het oude systeem en zet alleen de bonnen over die na de overstapdatum doorlopen. Zo voorkom je dat een reparatie half in het ene en half in het andere systeem staat.
+
+### Hoe lang bewaar ik de gegevens uit mijn oude kassa?
+
+Voor basisgegevens zoals je in- en verkoopadministratie en voorraadadministratie geldt een bewaarplicht van 7 jaar. De bestanden moeten bij een controle bruikbaar zijn, dus bewaar een export die je zonder het oude pakket kunt openen.
 
 ### Verlies ik mijn Google reviews als ik van software wissel?
 
-Nee, Google reviews staan aan je Google Bedrijfsprofiel en hebben niets met je bedrijfssoftware te maken. Wat wel verandert: een modern systeem kan na elke reparatie automatisch om een review vragen, zodat je er eindelijk aan denkt zonder eraan te denken.
+Nee, Google reviews staan aan je Google Bedrijfsprofiel en hebben niets met je bedrijfssoftware te maken. Wat wel kan veranderen: een nieuw systeem kan na elke reparatie om een review vragen. Hoe dat werkt lees je bij [google reviews verzamelen als fietsenmaker](/reviews).
 
-## Conclusie: drie datasets, een rustig moment, een schoon bestand
+### Kan ik het oude en het nieuwe systeem naast elkaar laten draaien?
 
-Bedrijfssoftware migreren als fietsenwinkel is geen software-project maar een data-project. Wie de drie datasets kent, de overstap buiten het seizoen plant en zijn artikelbestand opschoont voor de import, is in zes weken over en heeft er daarna nooit meer omkijken naar.
+Alleen met het oude op alleen-lezen. Voer je 2 weken alles dubbel in, dan heb je na 1 week al 2 voorraadstanden die niet meer overeenkomen, precies het probleem waar je mee begon.
 
-Jij repareert, wij regelen de rest. Benieuwd wat dat kost voor jouw winkel? Bekijk de [tarieven van FietsenAI](/tarieven) en reken het zelf uit.
+## Na de overstap: laat het nieuwe systeem werk doen
 
-<div class="container"><div class="row justify-content-center"><div class="col-lg-10 col-xl-8 mx-auto"><p class="lees-ook my-5 px-4 py-3 rounded-3 fs-6 text-dark" style="background-color: rgba(193, 255, 114, 0.18);"><strong class="text-dark">Lees ook:</strong> <a href="/blog/welkom-mailflow-nieuwe-fietsenwinkel-klanten" class="text-dark fw-semibold">Welkom-mailflow voor nieuwe fietsenwinkel-klanten</a> →</p></div></div></div>
+Bedrijfssoftware migreren als fietsenwinkel is vooral een dataklus. Wie de 3 datasets kent, de overstap buiten het seizoen plant, de afspraken vooraf regelt en het artikelbestand opschoont voor de import, staat in 6 weken in het nieuwe systeem met data waar je op kunt bouwen.
+
+Daarna begint het leuke deel: klaarmeldingen, onderhoudsherinneringen en reviewverzoeken die vanzelf uitgaan omdat klant, fiets en werkbon eindelijk aan elkaar hangen. Jij repareert, wij regelen de rest. Wil je weten welk onderdeel in jouw winkel als eerste werk uit handen kan nemen? Vraag een [gratis ai scan voor fietsenmakers](/gratis-scan) aan als eerste stap.

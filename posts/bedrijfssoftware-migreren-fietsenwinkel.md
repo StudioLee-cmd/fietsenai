@@ -7,7 +7,7 @@ image: "/images/blog/bedrijfssoftware-migreren-fietsenwinkel.jpg"
 authorSlug: "tim-van-der-lee"
 tags: ["Software", "Werkbon", "Voorraad"]
 cluster: "automatisering"
-updated: "2026-12-04"
+updated: "2026-12-16"
 ---
 
 Vraag drie systemen in je winkel hoeveel 28 inch binnenbanden er liggen en je krijgt drie antwoorden. De kassa zegt 12, de Excel van de werkplaats zegt 9 en in de ordner met werkbonnen staat nog een reparatie waar er 2 voor gereserveerd zijn. Op zo'n avond besluiten de meeste fietsenmakers dat er één pakket moet komen dat kassa, werkplaats en voorraad samen bijhoudt.
@@ -17,12 +17,14 @@ Dan komt de vraag waar het om draait: hoe krijg je jaren aan klanten, reparaties
 **In het kort:**
 
 - Er verhuizen 3 datasets: klanten met de historie per fiets, de werkplaatsagenda met werkbonnen en je voorraad met het artikelbestand.
-- De grootste fout is alleen de kassa-omzet exporteren en de reparatieregels per fiets vergeten.
+- Valkuil 1: alleen de kassa-omzet exporteren en de reparatieregels per fiets vergeten.
 - Stap niet over tussen maart en juni. Plan de migratie tussen oktober en februari en reken op 4 tot 6 weken.
 - Een proefimport van 50 artikelen en 10 klanten laat zien of prijzen, btw en voorraad goed overkomen.
 - Houd je oude pakket op alleen-lezen tot alle exports binnen zijn, en sluit met je nieuwe leverancier een verwerkersovereenkomst.
 
 ## De drie datasets die mee moeten
+
+![De drie datasets die mee moeten](/images/blog/bedrijfssoftware-migreren-fietsenwinkel-2.jpg)
 
 Een softwarewissel wordt overzichtelijk zodra je hem opknipt in de 3 soorten data die je winkel draaiend houden. Elke dataset heeft een eigen moment in de planning.
 
@@ -49,7 +51,7 @@ Per dataset ziet de verdeling er zo uit:
 
 ## Valkuil 1: je exporteert alleen de kassa-omzet
 
-De kassa is het zichtbaarste systeem, dus daar begint bijna iedereen. Maar omzetcijfers zijn het minst waardevol om over te zetten: ze staan ook in je boekhouding. Voor je basisgegevens, zoals grootboek, in- en verkoopadministratie en voorraadadministratie, geldt een [bewaarplicht van 7 jaar](https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/zakelijk/ondernemen/administratie/hoelang-moet-u-gegevens-bewaren). Volgens [Ondernemersplein](https://ondernemersplein.overheid.nl/wetten-en-regels/administratie-bijhouden-en-bewaren/) geldt die plicht ook voor computerprogramma's en bestanden: ze moeten bij een controle bruikbaar zijn. Dat dek je af met een archiefexport als PDF en CSV die je ook zonder het oude pakket kunt openen. Laat je boekhouder bevestigen dat die export bij een controle volstaat, en spreek af wie het archief bewaart. Wat je niet terugkoopt: de servicegeschiedenis per klant en per fiets.
+De kassa is het zichtbaarste systeem, dus daar begint bijna iedereen. Maar omzetcijfers zijn het minst waardevol om over te zetten: ze staan ook in je boekhouding. Voor je basisgegevens, zoals grootboek, in- en verkoopadministratie en voorraadadministratie, geldt een [bewaarplicht van 7 jaar](https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/zakelijk/ondernemen/administratie/hoelang-moet-u-gegevens-bewaren). Volgens [Ondernemersplein](https://ondernemersplein.overheid.nl/wetten-en-regels/administratie-bijhouden-en-bewaren/) geldt die plicht ook voor computerprogramma's en bestanden: ze moeten bij een controle bruikbaar zijn. Dat dek je af met een archiefexport als PDF en CSV die je ook zonder het oude pakket kunt openen. Laat je boekhouder bevestigen dat die export bij een controle volstaat, en spreek af wie het archief bewaart. Wat je na het opzeggen niet meer terugkrijgt, is de servicegeschiedenis per klant en per fiets.
 
 ### Vraag deze 4 exports op zolang je account actief is
 
@@ -66,7 +68,7 @@ Stel: in september komt een vaste klant binnen met een e-bike die onderweg twee 
 
 ## Valkuil 2: je stapt over midden in het voorjaar
 
-Van maart tot juni staat elke fietsenwerkplaats vol. Wie dan van systeem wisselt, laat zijn monteurs een nieuw pakket leren terwijl de wachtrij groeit, en elke importfout raakt meteen een klant aan de balie. Plan de overstap in de stille maanden, oktober tot februari, en houd de weken van je eigen acties en de 2 weken rond de feestdagen vrij.
+Van maart tot juni staat de werkplaats bij de meeste fietsenmakers vol. Wie dan van systeem wisselt, laat zijn monteurs een nieuw pakket leren terwijl de wachtrij groeit, en elke importfout raakt meteen een klant aan de balie. Plan de overstap in de stille maanden, oktober tot februari, en houd de weken van je eigen acties en de 2 weken rond de feestdagen vrij.
 
 ### Rekenvoorbeeld: zes weken van eerste export tot overstap
 
@@ -88,8 +90,6 @@ Loopt het uit tot half februari, dan heb je nog 2 weken speling voor de eerste d
 In die 6 weken gaat de telefoon gewoon door, en juist dan zit je met je hoofd in een importbestand. Een [ai telefonist voor fietsenmakers](/voice-ai) neemt op terwijl jij artikelen koppelt, noteert de vraag en zet een terugbelverzoek klaar. Zo blijft een aanvraag voor een beurt niet liggen omdat jij om 21.00 uur nog btw-tarieven zat te controleren.
 
 ## Valkuil 3: je vervuilde artikelbestand gaat één-op-één mee
-
-![Valkuil 3: je vervuilde artikelbestand gaat één-op-één mee](/images/blog/bedrijfssoftware-migreren-fietsenwinkel-2.jpg)
 
 Tien jaar aan dubbele artikelnummers, oude leveranciers en spookvoorraad importeren betekent tien jaar ruis in je nieuwe systeem. Doe eerst een proefimport met 50 artikelen en 10 klanten en loop het resultaat na: kloppen prijzen, btw-tarieven en voorraadstanden, en hangen de fietsen aan de goede klant?
 
@@ -138,6 +138,12 @@ Leg deze 6 vragen voor voordat je tekent. Een leverancier die er 2 niet kan bean
 
 Twijfel je nog welk pakket het wordt, lees dan eerst de [vergelijking van kassasystemen voor fietswinkels](/blog/beste-kassasysteem-fietswinkels-2026) en leg deze vragen naast de 2 of 3 pakketten die overblijven.
 
+## Spreek af wanneer je de overstap uitstelt
+
+Kies vóór de proef drie situaties die op de eerste ochtend moeten werken: een gewone verkoop aan de kassa, een terugbelverzoek bij een fiets in reparatie en een onderdeel dat al voor een klant is gereserveerd. Laat iemand van de balie en iemand uit de werkplaats samen door alle drie gaan. Een geslaagde import is pas bruikbaar als zij de gegevens aan dezelfde klant en dezelfde fiets kunnen terugvinden.
+
+Maak op de laatste avond een lijst van de werkbonnen en bestellingen die nog open zijn. Vergelijk die aan beide kanten. Zie je verschil in aantal of ontbreekt de relatie met een aanbetaling, stel de overstap dan uit. Stel je uit, spreek dan af dat iedereen de volgende werkdag in het oude pakket blijft werken. Voert de een bonnen in het oude systeem in en de ander in het nieuwe, dan weet je later niet meer welke stand klopt.
+
 ## Zo pak je de overstap aan
 
 1. **Kies je moment.** Tussen oktober en februari, buiten je actieweken, met 4 tot 6 weken doorlooptijd.
@@ -173,4 +179,4 @@ Alleen met het oude op alleen-lezen. Voer je 2 weken alles dubbel in, dan heb je
 
 Bedrijfssoftware migreren als fietsenwinkel is vooral een dataklus. Wie de 3 datasets kent, de overstap buiten het seizoen plant, de afspraken vooraf regelt en het artikelbestand opschoont voor de import, staat in 6 weken in het nieuwe systeem met data waar je op kunt bouwen.
 
-Daarna begint het leuke deel: klaarmeldingen, onderhoudsherinneringen en reviewverzoeken die vanzelf uitgaan omdat klant, fiets en werkbon eindelijk aan elkaar hangen. Jij repareert, wij regelen de rest. Wil je weten welk onderdeel in jouw winkel als eerste werk uit handen kan nemen? Vraag een [gratis ai scan voor fietsenmakers](/gratis-scan) aan als eerste stap.
+Daarna begint het leuke deel: klaarmeldingen, onderhoudsherinneringen en reviewverzoeken die vanzelf uitgaan omdat klant, fiets en werkbon eindelijk aan elkaar hangen. Jij repareert, wij regelen de rest. Wil je weten hoe je website er nu voor staat? Vraag een [gratis ai scan voor fietsenmakers](/gratis-scan) aan: je krijgt een cijfer op SEO en vindbaarheid, conversie, AI-vindbaarheid en de lokale signalen op je pagina, met de belangrijkste verbeterpunten.

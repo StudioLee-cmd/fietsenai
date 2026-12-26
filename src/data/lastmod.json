@@ -24,12 +24,12 @@
   "sha256": "9503eef260fa8c1f783334cd09684e4477379acd313ced35b10b5beb8b40a270"
  },
  "bedrijfssoftware-migreren-fietsenwinkel": {
-  "lastmod": "2026-11-15T15:58:13+01:00",
-  "sha256": "3684abd16b4f205a7ce0527b92858b6e166a7192ce9ddeee0f6b33d34cbff171"
+  "lastmod": "2026-12-16T04:53:16+01:00",
+  "sha256": "a1e35b82d853643ea87a1ed13f1da092ac80425aa1ddcc173f9b6b7367bc134f"
  },
  "beste-kassasysteem-fietswinkels-2026": {
-  "lastmod": "2026-11-12T19:30:23+01:00",
-  "sha256": "d4397011108a888e9e717b830cc58ec0cee4b85a35b94ac970b63674fe835f4f"
+  "lastmod": "2026-11-20T15:54:48+01:00",
+  "sha256": "4b1bcd60dd14ca8e3a659754856736f0a78fae3952a553e1491cf2efbc1f66a5"
  },
  "buurtwerk-fietsenwinkel-lokale-zichtbaarheid-boekingen": {
   "lastmod": "2026-11-15T15:58:13+01:00",
@@ -52,16 +52,24 @@
   "sha256": "4b875d8f6eb1ae578445951fa3723d6bab73def721f102dc42b38d1cdf105d6a"
  },
  "crm-voor-fietsenwinkels-klantkaart-per-fiets": {
-  "lastmod": "2026-11-15T15:58:13+01:00",
-  "sha256": "98807219b01bf1542a23d65359615802015c13d1b45024998a2ab315118fc67d"
+  "lastmod": "2026-11-15T16:15:02+01:00",
+  "sha256": "885eed47a9efacb4abdcd46b1b83469edf1b8444c910b4c6979580139938a729"
+ },
+ "cross-sell-mailflow-reparatie-e-bike-upgrade": {
+  "lastmod": "2026-11-30T02:08:11+01:00",
+  "sha256": "e02d81772144490b41f47b1369818e0cd27431d466e55ebdc27eaa4e1b4476f1"
  },
  "diefstalbeveiliging-fiets-gps-airtag-en-service": {
-  "lastmod": "2026-11-15T15:58:13+01:00",
-  "sha256": "698b5c94c39dd42fa76fdade951de538fa749bcd4025a580836f8a624d1faefe"
+  "lastmod": "2026-11-15T16:15:02+01:00",
+  "sha256": "8c68bc9399e2fca6c1742453aff7d8883dca7118a33473e324c02ec5cec82f13"
  },
  "digitaal-planbord-fietswerkplaats": {
   "lastmod": "2026-11-12T17:12:23+01:00",
   "sha256": "3da20a3b99c9348a9e2f6615b29b8561d7668138b40ac6ad34ae9c671dc334e3"
+ },
+ "digitale-handtekening-fiets-ophalen-werkplaats": {
+  "lastmod": "2026-11-25T02:49:00+01:00",
+  "sha256": "a19cbf4d180a1e0cc281eb44e569aaa834c535768a24f00a6c6b24003dec3fef"
  },
  "e-bike-onderhoud-vragen-fietsenmaker": {
   "lastmod": "2026-11-15T15:58:13+01:00",
@@ -76,8 +84,8 @@
   "sha256": "484a1642e593317d59dc6114b29853cc70a8cb2419d3140daebac6637ae1b10d"
  },
  "e-bike-werkplaats-doorlooptijd-verkorten": {
-  "lastmod": "2026-11-12T19:30:23+01:00",
-  "sha256": "d39942b4ca9c0ea10ced235814d9064f83a905f749fb325c8ce40b34137d263f"
+  "lastmod": "2026-11-20T15:54:48+01:00",
+  "sha256": "7f757df4034f8f156d6ad3936f3831fbc36842cc3c458bd6313a100e1ef75e20"
  },
  "eenmalige-reparatie-vaste-klant-fietsenmaker": {
   "lastmod": "2026-11-12T19:30:23+01:00",
@@ -88,12 +96,12 @@
   "sha256": "3484dbe3dda67ce9cf5d31902ecf6d9345627ee3c7703a3a4a084302734aa79a"
  },
  "email-marketing-fietswinkel-onderhoud": {
-  "lastmod": "2026-11-12T19:01:56+01:00",
-  "sha256": "4336bf2b1c3668ec5867ac6be196f617e40ceb56c4f51c72696acf5f1fdeb411"
+  "lastmod": "2026-11-20T15:54:48+01:00",
+  "sha256": "f8d006f9d202843aa15862b20907f3d2c7f3b6a3186991b4690aee52e276603d"
  },
  "fiets-klaar-melding-klanten-blij": {
-  "lastmod": "2026-11-15T15:58:13+01:00",
-  "sha256": "668ea836a83afdf5397e684cf43ac0e5b4b8ff6a3c8a8e855a190cb769556e61"
+  "lastmod": "2026-11-20T15:54:48+01:00",
+  "sha256": "8bfc029a6be7a82b3caabea2712518dc48acd576ce6612f431b210ccd92a7f4a"
  },
  "fiets-ophaalservice-automatiseren": {
   "lastmod": "2026-11-15T15:58:13+01:00",
@@ -108,8 +116,8 @@
   "sha256": "227e2c337f8fe3a1a60ff3990749a5571ee3f6daae5bdaeac2647a5587893195"
  },
  "fietsenmaker-vindbaar-chatgpt-ai-search": {
-  "lastmod": "2026-11-15T15:58:13+01:00",
-  "sha256": "1095c66f188d08de09c062f0169edb9e24078a9b46b7af8957d1d58a99c704e9"
+  "lastmod": "2026-11-20T15:54:48+01:00",
+  "sha256": "c2b7e4c4ca573ecd4e73cc6f5b5ddedb4889d1268ea08072df0a0f9900e962a6"
  },
  "fietsenwinkel-automatiseren": {
   "lastmod": "2026-11-12T19:01:56+01:00",
@@ -120,12 +128,12 @@
   "sha256": "f5f666e0eebafa378a21e8f44f870369a370dd8d03bc6bc13668e43cbdac2c8b"
  },
  "fietsenwinkel-reparatie-no-shows-voorkomen": {
-  "lastmod": "2026-11-12T19:01:56+01:00",
-  "sha256": "88603cab6b36133556c1107533662c0570c5f6af7fa3fe3865e98ab0789092b8"
+  "lastmod": "2026-11-20T15:54:48+01:00",
+  "sha256": "ee12bcda31f6b00065eba7edced5c8a290aac4535f344bb7eba74e5dce61e11f"
  },
  "fietsenwinkel-seizoenspiek-voorjaar-2026": {
-  "lastmod": "2026-11-12T19:30:23+01:00",
-  "sha256": "39857ab33aac2be424cb46556c6225067317376aec7d8a91b93c69c28c917e06"
+  "lastmod": "2026-11-20T15:54:48+01:00",
+  "sha256": "6d88cb7de9048d0b7386f48c323f7f939b148760a4a35d82ebec191f6316a32c"
  },
  "fietsenwinkel-vindbaar-google-lokaal": {
   "lastmod": "2026-11-15T15:58:13+01:00",
@@ -152,28 +160,32 @@
   "sha256": "cf3d1c40dd21c2aad7294ffc0614a9196be0b84cdfa500c5c8bd931e801fb0dd"
  },
  "fietswinkel-online-vindbaarheid-90-dagen-plan": {
-  "lastmod": "2026-11-15T15:58:13+01:00",
-  "sha256": "c6e723ee2d37386431d70beb797b338fbd6dc84f555e7457173b0c4e7966afbf"
+  "lastmod": "2026-11-20T15:54:48+01:00",
+  "sha256": "5b68fa3472f8663de3bc9f356f51bbac6e77de3f7bd8b27d87a2948ab6e19a73"
  },
  "fietswinkel-website-meer-klanten": {
   "lastmod": "2026-11-12T19:30:23+01:00",
   "sha256": "96c828d81040eed844f621d64874c072259677c60a24541577a721ee3b2c2863"
  },
  "google-bedrijfsprofiel-fietswinkel": {
-  "lastmod": "2026-07-31T22:20:40+02:00",
-  "sha256": "527224d9ba114a1372636abcfc5e3140514885ae79be00046505766acce87332"
+  "lastmod": "2026-11-20T15:54:48+01:00",
+  "sha256": "11161771c6b777a4ebc7dc5bedfa4b6d0905afafa55d7b15543825621693a91e"
  },
  "google-bedrijfsprofiel-posts-fietsenwinkel-seizoen": {
-  "lastmod": "2026-11-15T15:58:13+01:00",
-  "sha256": "8c8108e351adaf8a153220da781e01d1e41b56e16eff47e623e728b2a75a3b41"
+  "lastmod": "2026-11-20T15:54:48+01:00",
+  "sha256": "f93b4980762c73e7d24cf1836315fd8eadf9054311a8747f0c16d587c8c2742b"
  },
  "google-bedrijfsprofiel-services-fietswinkel": {
-  "lastmod": "2026-11-15T15:58:13+01:00",
-  "sha256": "3126f85e150f7ecde84a4ea4bffda737e30b9039bc2cb70201f60fe060b17cc3"
+  "lastmod": "2026-11-15T16:15:02+01:00",
+  "sha256": "544fdc8f5313b62a09e1cd1475c766ef1f94fa4d50a93d17b9efa89dea5e33ba"
+ },
+ "google-lens-visueel-zoeken-fietsenmaker-vindbaar": {
+  "lastmod": "2026-12-23T02:01:48+01:00",
+  "sha256": "3cb8aa0d256a25c9bc15d942000352b9b0570edd4c5a64868a114f2eabe17115"
  },
  "google-maps-fietswinkel-optimaliseren": {
-  "lastmod": "2026-11-15T15:58:13+01:00",
-  "sha256": "adf88a6bf3b18a6707774243d6883020b5a8c5b319e71775d6b84938e9bd2efd"
+  "lastmod": "2026-11-20T15:54:48+01:00",
+  "sha256": "edd69f625b2e9143f7a0f53d781bfb3dff6ff9253c458174641bc5671c24e07d"
  },
  "google-qa-fietsenmaker-vragen-vooraf-beantwoorden": {
   "lastmod": "2026-11-15T15:58:13+01:00",
@@ -184,20 +196,20 @@
   "sha256": "898fb04dcaf384cdcef14bfcdee0eaeefa50df5e64580ca2d0abdf3d45cba726"
  },
  "hoe-een-fietswinkel-meer-klanten-trekt-via-google": {
-  "lastmod": "2026-11-12T19:01:56+01:00",
-  "sha256": "7e85ae742615ddac3120408c7e782e90531a285aebaedfe5b1b27561817d5e81"
+  "lastmod": "2026-11-20T15:54:48+01:00",
+  "sha256": "ca7b3fe9f0a666df0a33c35147687592871a4c08e3f026d3ab58e046ea8323f8"
  },
  "hoe-fietswinkel-ai-gebruikt-service-marketing": {
-  "lastmod": "2026-11-12T19:30:23+01:00",
-  "sha256": "0b4b911cba0feb3e187581431d09a603c9b28efee92416511061413ee22641fc"
+  "lastmod": "2026-11-20T15:54:48+01:00",
+  "sha256": "9251747fff2e36be9ece8c2da14e7b7f5af2845f3a65dbc64a02bf7846a1a29e"
  },
  "instagram-contentkalender-fietsenwinkel-30-dagen": {
   "lastmod": "2026-11-15T15:58:13+01:00",
   "sha256": "a52e3c4a4e3ec3e6ee6bbb26859536a39ae64fad9413ec4f09e99c9ef23f9de5"
  },
  "instagram-fietsenmaker-7-content-ideeen-werken": {
-  "lastmod": "2026-11-15T15:58:13+01:00",
-  "sha256": "26883e4a50ab8024e34367c8a90226470ce99d5876eec5efc597eee6d78e9fa8"
+  "lastmod": "2026-11-15T16:15:02+01:00",
+  "sha256": "1c92875726b1e6db1b36cfc11576db47c0cef9b30e5cd4d614aaeaa290a67b19"
  },
  "instagram-reels-fietsenmaker-5-formats": {
   "lastmod": "2026-11-15T15:58:13+01:00",
@@ -212,20 +224,20 @@
   "sha256": "a212a5524bd7f20068a0eeb8bfba9ce1962ccb9e9548d3428b3731c3f977a8b2"
  },
  "klanttevredenheid-fietswinkel-loyale-klanten": {
-  "lastmod": "2026-11-12T19:01:56+01:00",
-  "sha256": "9431ef7837fb86ec9f03c4dd4071f4ed64a2f6cbdde659de93546fcbf89d20c3"
+  "lastmod": "2026-11-20T15:54:48+01:00",
+  "sha256": "3567178d08d275f279e4bfd5f2b04ee84ddf335b976302168cab24f71dfbd5f6"
  },
  "laadtijd-fietsenwinkel-website-mobiel": {
   "lastmod": "2026-11-15T15:58:13+01:00",
   "sha256": "bd0e19b93beb01f2f0bb8340617a30ba3a810bad570f1223827fa01bcab3213c"
  },
  "lead-opvolging-fietswinkel-aanvragen": {
-  "lastmod": "2026-11-12T19:30:23+01:00",
-  "sha256": "72c8efa51c340a8c1dc0fa347fbddccd1ef3a73a11d67e4061e97e9600e6db44"
+  "lastmod": "2026-11-20T15:54:48+01:00",
+  "sha256": "d17e0b56ef3cddb0045ea3159d374fff3dcaac248859ce14a179d85eba6e8495"
  },
  "leadgeneratie-fietswinkel": {
-  "lastmod": "2026-11-15T15:58:13+01:00",
-  "sha256": "e3803eda2430e6a97589d88218cf587504b098f1c9fd9df622e502e4958a7b3d"
+  "lastmod": "2026-11-20T15:54:48+01:00",
+  "sha256": "80a386d423cea50560fd523206aaead8b61f56a2861b40507a0244df4fdab0b0"
  },
  "leads-opvolgen-fietsenwinkel-reparatie": {
   "lastmod": "2026-11-15T15:58:13+01:00",
@@ -244,20 +256,24 @@
   "sha256": "fb4bafa71b488b197de1ebd4cc766aca8da344c167b50ad67c06ad116522b1f7"
  },
  "meer-google-reviews-fietswinkel": {
-  "lastmod": "2026-11-15T15:58:13+01:00",
-  "sha256": "73d4ab5e93bf8d03676161c517b730977f4650577e00a0329037478b49908c60"
+  "lastmod": "2026-11-20T15:54:48+01:00",
+  "sha256": "32129773ef23aad5ab687685c862a98cd1dc53a847ca80aae551384fa07c25ca"
  },
  "mond-tot-mondreclame-fietswinkel": {
-  "lastmod": "2026-11-15T15:58:13+01:00",
-  "sha256": "d9c099f1628f1b97f45cdc82fce96c5ca48e8ff0ccaa2000e80050e63767e94e"
+  "lastmod": "2026-11-20T15:54:48+01:00",
+  "sha256": "ac611350a59e49f33aed8dfb7c8c6705dc397262f19c8b22baceb59584d17cf7"
  },
  "nps-fietsenwinkel-klanttevredenheid": {
   "lastmod": "2026-11-15T15:58:13+01:00",
   "sha256": "d9635caa4ff9ff1200e9df1abdbdd5e4773e62cc15da00b4319d23f184e81da9"
  },
  "offerte-e-bike-reparatie-transparant-prijsgevoelige-klant": {
-  "lastmod": "2026-11-15T15:58:13+01:00",
-  "sha256": "b32a502a18683d67ec62ca79ff54e2889961ac33555f96f9d8b37ab18cba3996"
+  "lastmod": "2026-11-20T15:54:48+01:00",
+  "sha256": "edb3ef6149ffdc960de46c8c35df8a9903a2712665388d35b7872b7ffe70c4b5"
+ },
+ "onderdelen-bestellen-digitale-werkbon-werkplaats": {
+  "lastmod": "2026-11-26T18:15:11+01:00",
+  "sha256": "945f26fa81352e3ab96d9253cae281b5d7a4e166ad6770b1365a067420cbc4bd"
  },
  "onderhoudsabonnement-fietsenmaker-whatsapp-flow": {
   "lastmod": "2026-11-15T15:58:13+01:00",
@@ -268,16 +284,24 @@
   "sha256": "dc58d4257f8677ec05214e0baa9e2903f739b3720d2e646394f4b6e2599e2264"
  },
  "online-reputatie-fietswinkel": {
-  "lastmod": "2026-11-15T15:58:13+01:00",
-  "sha256": "f9fafe861bc9ff99f9856b7f72a973fa9ead52b5acb5402026543a09af5668d0"
+  "lastmod": "2026-11-20T15:54:48+01:00",
+  "sha256": "5e84bfc273be226e3bd2713da46d980414c2c90bde3caf48528d72f7139a8674"
+ },
+ "openingstijden-vakantiesluiting-automatisch-melden": {
+  "lastmod": "2026-12-07T02:21:41+01:00",
+  "sha256": "b58a3887bfd3d0d4dd4f54c2abb33dbeadc3f44621c37d60e3bc21e9a77340e1"
  },
  "personal-branding-fietswinkel-regio": {
-  "lastmod": "2026-11-12T19:30:23+01:00",
-  "sha256": "8949e3a7c38dbbc3200772842f0a19343d5649f5b8a87ab3e4fcc1bfd542035e"
+  "lastmod": "2026-11-20T15:54:48+01:00",
+  "sha256": "0b8c8c3729e885201e5a520746df1f08d03ac0c67d5bc0ea596f62ca27a49a58"
  },
  "prijzen-communiceren-fietsenmaker": {
-  "lastmod": "2026-11-12T19:30:23+01:00",
-  "sha256": "d3807c8949680f9ab8eef6fd3b1f3bb26427a1dfdc6449ac2bcae9ebfbaa58d9"
+  "lastmod": "2026-11-20T15:54:48+01:00",
+  "sha256": "a92af3e5091eee3e07f9b691125abbd796f53fc1dbefc4d5c00024e17d1059d9"
+ },
+ "reparatiegarantie-vastleggen-werkbon-fietsenmaker": {
+  "lastmod": "2026-12-16T04:53:16+01:00",
+  "sha256": "8c10a14af94e0fc66b58259bbe1f1768d9fc973f014194b528e6b2276b9e9ce5"
  },
  "reparaties-toewijzen-juiste-monteur-fietsenmaker": {
   "lastmod": "2026-11-15T15:58:13+01:00",
@@ -288,8 +312,8 @@
   "sha256": "a352dc6c31ea283e3259e20b9b83f15a1838bf7248e0f68edb20c911e98ff0b5"
  },
  "review-strategie-fietswinkel": {
-  "lastmod": "2026-11-12T19:30:23+01:00",
-  "sha256": "26584e66c880fd3bfb13d4c5f85d01a6a705a4f5a8b64a96239c65e03ad782c7"
+  "lastmod": "2026-11-20T15:54:48+01:00",
+  "sha256": "314f7f9aa2d34d07ad53801553334b85cbabdae1ad7e971388697f78dc533e6b"
  },
  "reviews-beantwoorden-automatiseren-ai-fietsenmaker": {
   "lastmod": "2026-11-15T15:58:13+01:00",
@@ -308,20 +332,28 @@
   "sha256": "0d63e87170170a2722f4723fcd487adcc63fbe6ce99263d768a77b7dca859e17"
  },
  "samenwerken-als-fietswinkel-partners": {
-  "lastmod": "2026-11-15T15:58:13+01:00",
-  "sha256": "736bc764fe8ef82cf27554cd92ff5ea089a7459518f84d5c35428e2a20b65e07"
+  "lastmod": "2026-11-20T15:54:48+01:00",
+  "sha256": "46f051f27c72e6fa65cd3c2ec4012d382c8dc0b2972c329ee0a14455d549a3dd"
+ },
+ "schema-markup-fietsenwinkel-bikestore-zoekresultaten": {
+  "lastmod": "2026-11-26T18:15:11+01:00",
+  "sha256": "28db6771f0705e8c6f1ba2811eacbeef2ba9a9fbf43152310dcbfa3bb2bf4b97"
  },
  "seizoensmarketing-fietswinkel": {
-  "lastmod": "2026-11-12T19:30:23+01:00",
-  "sha256": "d16aa5536e0fc6432e6c0b34be64fcc0cf381474c16c12b3a7918e6187dd6312"
+  "lastmod": "2026-11-20T15:54:48+01:00",
+  "sha256": "76b337fafaa53748c4fddb74a484205e5dd62d312d416545dc3719e4b01f1fb5"
+ },
+ "seizoensopslag-winterfiets-stalling-inplannen": {
+  "lastmod": "2026-12-09T03:33:47+01:00",
+  "sha256": "a41aad6698b9b2b65c296ace82c561d1712211215f8ffcd295811472648041b6"
  },
  "social-media-fietswinkels-online": {
-  "lastmod": "2026-11-15T15:58:13+01:00",
-  "sha256": "787dcf428f345d1b027b3f65b6098f6459c0f67182a507df411c328b88452e36"
+  "lastmod": "2026-11-20T15:54:48+01:00",
+  "sha256": "ee738bdfbb3bce514d2b48abe7e8016ba205f16b4cce849d8aa877e5a9c7979c"
  },
  "specialiseren-fietswinkel": {
-  "lastmod": "2026-11-15T15:58:13+01:00",
-  "sha256": "2ea2e319d6715f00ffc55e8088c07328da294f4212e7657e3567ce7c5ffe8d1e"
+  "lastmod": "2026-11-20T15:54:48+01:00",
+  "sha256": "cd17da927557dd1cc239d5ca4b1a6d65503748d492365c43fb877f38621de7d8"
  },
  "spoedtarief-vrijdagavond-ai-script-fietsenwinkel": {
   "lastmod": "2026-11-15T15:58:13+01:00",
@@ -335,13 +367,21 @@
   "lastmod": "2026-11-15T15:58:13+01:00",
   "sha256": "1da7a317c2ca9fecdc263714ae324457beb548e8fac09e7260f6b7e497a9726f"
  },
+ "tweede-vestiging-openen-fietsenwinkel": {
+  "lastmod": "2026-12-21T01:28:46+01:00",
+  "sha256": "83d74ba2d2cec3593bae6bf420f08c1661e3d4baf359a2ff3e9f9589c136b33e"
+ },
+ "urenregistratie-monteurs-werkbon-app-fietswerkplaats": {
+  "lastmod": "2026-11-26T18:15:11+01:00",
+  "sha256": "680a694d08c66a0ecfd6144cf335e7bc851edb3c7fec23b98455dd1ff0938c95"
+ },
  "vaste-klanten-fietswinkel-ambassadeur": {
-  "lastmod": "2026-11-12T19:30:23+01:00",
-  "sha256": "e8bdc06877737d812508bd3300dd1334370b482edcfaac80d3495b53728f3210"
+  "lastmod": "2026-11-20T15:54:48+01:00",
+  "sha256": "e9537d6ebef60e9e1bf2d1dae4fcac4aa5984883bbc736a8c90094623028fb6e"
  },
  "vindbaarheid-fietswinkel-online-klanten-trekken": {
-  "lastmod": "2026-11-12T19:30:23+01:00",
-  "sha256": "eabd6eeeb45faff76cbc16d833d4d28e726a301801c339fe327e86eb89599050"
+  "lastmod": "2026-11-20T15:54:48+01:00",
+  "sha256": "69a5f23d99c99e4d75bad5c1293fa9c41ab7a8c7e539f2f52fcd591c7d988f79"
  },
  "voice-ai-fietsenmaker-telefoontjes-tijdens-reparatie": {
   "lastmod": "2026-11-15T15:58:13+01:00",
@@ -351,29 +391,33 @@
   "lastmod": "2026-11-12T19:30:23+01:00",
   "sha256": "b3693c8a50eb25012404aa55ad4d900861bc2e03f149a3726908f52f2817ba50"
  },
+ "wachten-op-onderdelen-klant-automatisch-bijpraten": {
+  "lastmod": "2026-12-02T00:55:40+01:00",
+  "sha256": "fb16f7a527bcb6d017f10c81ae16821ea5df2feb1b12e9917e76daf80005a682"
+ },
  "wat-is-chatgpt-hoe-gebruik-je-het-als-fietswinkel": {
-  "lastmod": "2026-11-15T15:58:13+01:00",
-  "sha256": "0a825399492e03723c6781051e35889758f77101f4adf0fbddd3086360eb7540"
+  "lastmod": "2026-11-20T15:54:48+01:00",
+  "sha256": "79e4075adbd53b4bbfaa60844483891687420f34930e816ca4b6192f63b85f30"
  },
  "webshop-fietswinkel-online-verkopen": {
-  "lastmod": "2026-11-15T15:58:13+01:00",
-  "sha256": "7b6d3385ff502cb1f273f4d20a879ebefbec35386cb0ab62c5c16b024237b8d9"
+  "lastmod": "2026-11-20T15:54:48+01:00",
+  "sha256": "0c1c52560adfbe533fba0e8b8b0178c3e9a002e19bde58ab0663bc143e313fbc"
  },
  "webshop-kassa-synchroon-fietsenwinkel": {
-  "lastmod": "2026-11-15T15:58:13+01:00",
-  "sha256": "51796986cc3c00d2d066b129125841a86d3bd034c9f892b67e42e3f8a8e6dbf5"
+  "lastmod": "2026-12-18T00:38:58+01:00",
+  "sha256": "5e60c11185a7b1712bc7120d01f1640d4d0ae2ace966fc10fe30b6403742ac96"
  },
  "welkom-mailflow-nieuwe-fietsenwinkel-klanten": {
   "lastmod": "2026-11-15T15:58:13+01:00",
   "sha256": "e801330f51dc26f7b1dc93c807416581d53de48f81fe067a9e7c2a00ba2785ab"
  },
  "werkbon-administratie-fietswerkplaats-papier-naar-digitaal": {
-  "lastmod": "2026-11-15T15:58:13+01:00",
-  "sha256": "9ad93aa551a36e26c1380130c4c551310e3cf92c865c3624d4ab51c5381e4830"
+  "lastmod": "2026-11-20T15:54:48+01:00",
+  "sha256": "5b689d6fe1abcc0421493c8abe0d5949f0f4c95b5b056dc510225b9dcfa2bff1"
  },
  "whatsapp-business-fietsenwinkel-opzet-status-broadcasts": {
-  "lastmod": "2026-11-15T15:58:13+01:00",
-  "sha256": "346611c2c1fb8de2902863b163dd1b2b35af34c2c4d1cd0e67b7ecbab0f4d3ca"
+  "lastmod": "2026-11-15T16:15:02+01:00",
+  "sha256": "fdc6f5c7763aaf9170961b8830d219d32840c93c18d36333cacab776e5aca215"
  },
  "whatsapp-chatbot-fietsenwinkel-avondaanvragen-agenda": {
   "lastmod": "2026-11-15T15:58:13+01:00",
@@ -382,5 +426,9 @@
  "whatsapp-flow-fietsenwinkel-aanvraag-tot-review": {
   "lastmod": "2026-11-15T15:58:13+01:00",
   "sha256": "7622ba76498b59f6d6bc6d790815bd7a3858f592ae6cc11c559f084d4f1f57d9"
+ },
+ "zakelijke-reviews-lease-bedrijfsklanten-fietsenmaker": {
+  "lastmod": "2026-12-18T00:38:58+01:00",
+  "sha256": "6bb245ba35410883cbc7cdbe5ce1af099e8bcdf1f0f983315924b6fd211e29b2"
  }
 }

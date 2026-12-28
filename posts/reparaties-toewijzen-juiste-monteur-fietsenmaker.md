@@ -2,95 +2,184 @@
 title: "Reparaties toewijzen aan de juiste monteur als fietsenmaker"
 slug: reparaties-toewijzen-juiste-monteur-fietsenmaker
 date: "2026-07-20"
-excerpt: "Elke monteur die komt vragen wat hij nu moet pakken, kost jou tijd. Zo leg je de toewijzing vast in regels en beloof je een levertijd die klopt."
+excerpt: "Reparaties toewijzen aan de juiste monteur: een vaardighedenmatrix, labels op de werkbon en een planbord dat klussen verdeelt op kennis en drukte."
 image: "/images/blog/reparaties-toewijzen-juiste-monteur-fietsenmaker.jpg"
 authorSlug: "tim-van-der-lee"
-tags: ["Automatisering", "Planning"]
+tags: ["Werkbon", "Planning", "Workflow"]
 cluster: "automatisering"
+updated: "2026-12-28"
 ---
 
-Het is dinsdagochtend half tien in het voorjaar. Er staan veertien fietsen te wachten, je hebt twee monteurs, en in het eerste uur ben je al vier keer je eigen werk uit gestapt omdat iemand kwam vragen welke hij nu moest pakken. Niet omdat je monteurs het niet weten. Omdat jij de enige bent die het overzicht heeft.
+Het is maandagochtend. Je kijkt naar de rij fietsen, kent je mensen en verdeelt de reparaties over je monteurs. Tot de e-bike met een motorfout bij de leerling belandt, de ervaren monteur een middag binnenbanden plakt en de klant met de racefiets voor de derde keer belt wanneer hij klaar is. Dan blijkt dat toewijzen op gevoel werkt zolang jij zelf in de werkplaats staat en alles in je hoofd hebt.
 
-Dat is het echte knelpunt in een werkplaats met personeel. Niet de snelheid van je monteurs, maar het feit dat elke beslissing over wie wat doet nog steeds door jouw hoofd moet. Zolang die beslissing nergens vastligt, ben jij de planning. En een planning die in iemands hoofd zit, kan niet doorwerken als die iemand onder een fiets ligt. Dat is precies het soort beslissing dat je vastlegt met [workflow automatisering voor fietsenmakers](/automatisering).
+In een werkplaats met 2 tot 4 monteurs kun je die verdeling vastleggen in een paar eenvoudige regels: wie kan wat, welke soort klus is het, en hoe vol zit iedereen al. Als die regels op papier staan, kun je met je leverancier testen welke in software uitvoerbaar zijn. Dat is waar het automatiseren van de montage en de reparaties begint: niet bij een robot, maar bij een werkbon die vanaf de intake zegt wat voor klus het is. Hoe die opvolging verder loopt, van intake tot klaarmelding, zie je bij [workflow automatisering voor fietsenmakers](/automatisering).
 
 **In het kort:**
 
-- Je bent niet de bottleneck omdat je te weinig monteurs hebt, maar omdat de toewijzing nergens is vastgelegd.
-- Sorteer klussen op wat ze blokkeren, niet op hoe moeilijk ze zijn.
-- Vier vragen bij de intake bepalen de toewijzing, en die vragen kun je automatiseren.
-- Uit die toewijzing rolt een levertijd die je kunt waarmaken, in plaats van er een gokken.
-- De belofte die je doet, bevestig je automatisch, zodat niemand hoeft te bellen om te vragen hoe het staat.
+- Maak een vaardighedenmatrix: per monteur per soort klus een niveau van 0 tot 3. Dat kost 1 avond en scheelt elke dag discussie.
+- Label elke werkbon bij de intake met 1 soort klus en een geschatte tijd, zodat de verdeling niet pas aan de standaard gebeurt.
+- Verdeel op 2 dingen tegelijk: wie de klus kan en wie nog ruimte heeft vandaag.
+- Houd 1 vast blok per dag vrij voor spoed en uitloop, zodat een lekke band de planning niet omgooit.
+- Leg per fiets vast wie er eerder aan werkte. Een terugkomer gaat bij voorkeur naar dezelfde monteur.
 
-## Waarom jij de bottleneck bent
+## Waarom toewijzen op gevoel misgaat
 
-Zolang je alleen werkt, is er geen toewijzingsprobleem. Je pakt de volgende fiets en je weet zelf wat erin zit. Vanaf de tweede monteur verandert dat, en meestal veel abrupter dan verwacht. Er zijn dan namelijk niet twee keer zo veel handen, er is één set handen plus een stroom vragen die bij jou terechtkomt.
+Toewijzen op gevoel werkt in een werkplaats met 1 monteur en een eigenaar die alles ziet. Zodra er 2 of 3 mensen sleutelen, iemand parttime werkt of jij zelf vaker aan de balie staat, schuift het. Drie dingen gaan dan steeds mis.
 
-Elke onderbreking kost je meer dan de halve minuut die het gesprek duurt. Je legt je eigen klus neer, je schakelt naar een ander hoofd, je geeft antwoord, en dan moet je terug in wat je aan het doen was. Bij vier of vijf van die momenten per ochtend ben je een uur kwijt zonder dat er iets misging.
+1. **De specialist doet routinewerk.** Je monteur die als enige e-bike-systemen uitleest, staat een ochtend banden te wisselen omdat die klussen bovenop de stapel lagen.
+2. **De nieuwe monteur krijgt te zwaar werk.** Een klus die er eenvoudig uitzag, blijkt een hydraulische rem met lucht in het systeem. Halverwege moet iemand anders het overnemen.
+3. **Niemand weet hoe vol de dag van een collega is.** De een heeft 6 klussen, de ander 2, en dat zie je pas om 15.00 uur.
 
-En het vervelendste: de vraag is bijna altijd dezelfde. Wat pak ik nu. Een vraag die dezelfde vorm heeft en steeds opnieuw gesteld wordt, is geen overlegkwestie. Dat is een regel die nog niet is opgeschreven.
+### Voorbeeld: de maandagochtend
 
-## Sorteer op wat een klus blokkeert, niet op hoe zwaar hij is
+Stel: op maandag staan er 14 fietsen klaar. Er zijn 6 gewone beurten, 3 e-bikes met een foutmelding, 2 racefietsen voor afstellen, 2 lekke banden en 1 nieuwe fiets die gemonteerd moet worden. Je hebt 3 monteurs: Sanne doet e-bikes, Joost doet alles behalve elektronica, en Daan is net begonnen. Zonder regels pakt ieder de eerste fiets van de rij. Met regels gaan de 3 e-bikes naar Sanne, de racefietsen en de montage naar Joost, en krijgt Daan de beurten en banden die hij op niveau 1 beheerst, met een extra check door Joost. Zo blijft de diagnose bij de bevoegde monteur.
 
-De meeste werkplaatsen verdelen werk op gevoel voor moeilijkheid. De ervaren monteur krijgt het lastige werk, de jongste krijgt de banden. Dat voelt logisch en het loopt toch vast, want moeilijkheid zegt niets over doorstroming.
+## Een vaardighedenmatrix voor je team
 
-Wat er wel toe doet, is wat een klus bezet houdt. Een fiets die op een besteld onderdeel wacht, blokkeert geen monteur maar wel een plek in je werkplaats, soms dagenlang. Een klus die drie kwartier in de stand hangt, blokkeert de stand maar niemands aandacht daarna. Een klus waarvan je pas na het openmaken weet wat het is, blokkeert je hele planning, want je kunt er geen tijd op zetten.
+De basis van elke verdeling is een overzicht van wie wat kan. Dat hoeft geen HR-document te zijn. Een tabel met soorten klussen en per monteur een niveau is genoeg.
 
-Sorteer je op dat criterium, dan kantelt de volgorde. Niet omdat de moeilijke klussen minder belangrijk zijn, maar omdat je werkplaats stroomt op vrije plekken en vrije handen, niet op vakmanschap. Vakmanschap heb je al in huis. Doorstroming is wat je aan het organiseren bent.
+### Welke soorten klussen je onderscheidt
 
-![Werkbon-kaartjes met kleurstickers aan een stalen rail boven de werkbank, een haak leeg](/images/blog/reparaties-toewijzen-juiste-monteur-fietsenmaker-2.jpg)
+Houd het bij 6 tot 8 soorten. Meer maakt de matrix onleesbaar, minder maakt hem nutteloos. Een indeling die voor de meeste werkplaatsen werkt:
 
-## De vier vragen die de toewijzing bepalen
+| Soort klus | Voorbeeld | Minimaal niveau |
+|---|---|---|
+| Band en binnenband | Lekke band, nieuwe band | 1 |
+| Standaard beurt | Remmen, ketting, licht | 1 |
+| Versnelling en naaf | Afstellen, naaf openen | 2 |
+| Hydraulische remmen | Ontluchten, nieuwe leiding | 2 |
+| E-bike diagnose | Foutcode, accu, sensor | 2 |
+| Montage nieuwe fiets | Uitpakken, afstellen | 2 |
+| Wielen | Spaken, wiel richten | 2 |
 
-De regel die je opschrijft, hoeft niet ingewikkeld te zijn. Vier vragen bij de aanname zijn genoeg om vast te leggen wie een klus oppakt en wanneer.
+### Niveaus die iedereen begrijpt
 
-**Vraag 1: is er een onderdeel nodig dat er niet is?** Zo ja, dan gaat de fiets niet de werkplaats in maar de wachtrij, met de besteldatum eraan. Dit is de belangrijkste vraag, want een fiets die binnen ligt te wachten op een onderdeel is vaak de reden dat een werkplaats voller lijkt dan hij werkelijk is.
+Gebruik 4 niveaus en spreek af wat ze betekenen. Niveau 1: doet de eenvoudige varianten zelfstandig. Niveau 2: doet de klus volledig zelfstandig en controleert anderen. Niveau 3: is de persoon bij wie de rest met vragen terechtkomt. Zet per monteur bij elke soort klus een 0, 1, 2 of 3. Een 0 betekent: deze klus niet alleen.
 
-**Vraag 2: is de klus vooraf in te schatten of niet?** Bij een duidelijk omschreven klus zet je een tijd. Bij een klacht die je pas ziet als je kijkt, plan je alleen het kijken in, en pas daarna de rest. Die twee door elkaar plannen is waar levertijden sneuvelen.
+### Leerlingen en nieuwe monteurs
 
-**Vraag 3: hoe lang bezet de klus een plek?** Dit is de vraag die bepaalt of iets tussendoor kan of een blok nodig heeft. Twee korte klussen achter elkaar in een vrij halfuur zijn winst; één lange klus in datzelfde halfuur beginnen is verlies.
+Een nieuwe monteur begint met veel nullen en enen. Dat is precies waar de matrix voor dient: je ziet welke klussen iemand al alleen kan doen en waar de volgende stap ligt. Spreek elke 3 maanden af welke soort klus iemand erbij leert. Wie bij hydraulische remmen op 0 staat, doet de komende maand 4 keer mee met een collega en gaat daarna naar 1.
 
-**Vraag 4: moet deze specifieke monteur het doen?** Meestal niet. Alleen bij het werk dat echt aan één persoon hangt, zet je een naam. Bij al het andere zet je geen naam maar een categorie, zodat wie vrij is het kan pakken.
+## De intake bepaalt de toewijzing
 
-Deze vier vragen zijn precies het soort vaste stappen dat je niet elke keer opnieuw wilt bedenken. Zet ze als vast lijstje in je aannameproces, dan is [workflow automatisering](/automatisering) niets anders dan die vier antwoorden laten bepalen waar de klus terechtkomt.
+De verdeling begint niet aan de montagestandaard maar aan de balie of in het eerste bericht. Hoe beter de klacht bij binnenkomst is beschreven, hoe minder vaak een fiets bij de verkeerde monteur terechtkomt.
 
-Merk op wat vraag vier doet. Door standaard géén naam te zetten, haal je de meeste vragen aan de voorkant weg. Een monteur die vrij is pakt het bovenste kaartje in zijn categorie en hoeft niemand iets te vragen. Jij komt pas in beeld bij de uitzonderingen, en die zijn zeldzamer dan je denkt.
+### Vijf vragen aan de balie
 
-## Van toewijzing naar een levertijd die je waarmaakt
+1. Wat merk je precies: geluid, foutcode, iets wat niet schakelt of iets wat niet remt?
+2. Is het een e-bike, en zo ja: welk systeem en welke melding staat er op het display?
+3. Wanneer begon het, en is er onlangs iets aan de fiets gedaan?
+4. Moet de fiets vandaag of morgen terug, of is er geen haast?
+5. Is deze fiets eerder bij ons geweest?
 
-Zodra die vier vragen beantwoord zijn, heb je iets wat je daarvoor niet had. Je weet niet alleen wie de klus doet, je weet ook wanneer hij aan de beurt is. Daarmee kun je iets beloven.
+Vraag 2 en 5 zijn voor de toewijzing het belangrijkst. Plan een e-bike-foutcode bij een monteur met minstens niveau 2 voor diagnose. Bij een terugkerend probleem bekijk je eerst de oude werkbon.
 
-Dat is het punt waar dit voor de klant zichtbaar wordt. De meeste fietsenzaken zeggen "eind van de week" omdat dat veilig voelt. Veilig is het niet, want het is vaag genoeg om zowel te ruim als te krap te zijn, en de klant belt toch. Een datum die uit je eigen volgorde rolt, is een datum die klopt, en die kun je gewoon noemen.
+### Online en 's avonds: laat de chatbot de vragen stellen
 
-Hoe korter je doorlooptijd, hoe makkelijker die belofte wordt. Wie zijn [werkplaats sneller door de drukke maanden krijgt](/blog/e-bike-werkplaats-doorlooptijd-verkorten) heeft simpelweg meer ruimte om een datum te geven die dichtbij ligt. Toewijzing en doorlooptijd werken op elkaar in: een strakke volgorde levert kortere wachttijd op, en kortere wachttijd maakt de volgende belofte weer makkelijker.
+Veel aanvragen komen binnen buiten openingstijden, via je site of WhatsApp. Een [ai chatbot voor fietsenmakers](/chatbot) kan dezelfde 5 vragen stellen voordat de klant een tijd kiest. Denk aan een klant die om 21.30 uur schrijft dat de e-bike ‘Error 503’ geeft. De chatbot vraagt naar het merk van het systeem en de melding op het display. De volgende ochtend ligt er een aanvraag met een label e-bike diagnose, in plaats van een vaag bericht dat je eerst moet terugbellen.
 
-## De belofte automatisch bevestigen
+## Labels op de werkbon
 
-Een levertijd die je alleen aan de balie uitspreekt, bestaat voor de klant maar half. Hij onthoudt "donderdag" en jij onthoudt "donderdagmiddag als het onderdeel er is". Een flink deel van je hoe-staat-het-telefoontjes komt uit dat gat.
+Als de intake klopt, zet je er een label op. Elke werkbon krijgt 3 velden die de toewijzing sturen:
 
-Zet er daarom een bericht achteraan zodra de klus is toegewezen: wat je gaat doen, wanneer hij klaar staat, en wat er gebeurt als het onderdeel later komt. Dat is niets wat je handmatig moet willen typen tijdens een drukke ochtend. Wie de [klantcommunicatie automatiseert als fietsenmaker](/automatisering) laat dat bericht uit de toewijzing zelf volgen, dus het gaat weg zonder dat iemand eraan denkt.
+1. **Soort klus**, uit dezelfde lijst als in je matrix.
+2. **Geschatte tijd**, in blokken van 15 minuten.
+3. **Gewenste klaar-datum**, zoals met de klant afgesproken.
 
-Hetzelfde geldt voor het moment dat er iets verandert. Komt het onderdeel later, dan hoort de klant dat van jou voordat hij het zelf gaat vragen. Met [automatische herinneringen voor fietsenmakers](/automatisering) hangt die melding aan de besteldatum in plaats van aan jouw geheugen. En als de fiets klaar staat, gaat de klaarmelding er op dezelfde manier uit, zonder dat je aan het eind van de dag een rondje belletjes doet.
+Met die 3 velden kan iedereen in de werkplaats, en ook een systeem, zien waar de bon heen moet en wanneer. Werk je nog met papieren bonnen, dan is dit vaak het moment om over te stappen. Op papier kun je labels wel schrijven, maar niet sorteren of tellen. Hoe je die overstap in 30 dagen maakt, lees je bij [werkbonnen van papier naar digitaal](/blog/werkbon-administratie-fietswerkplaats-papier-naar-digitaal).
 
-## Waar de toewijzing wordt vastgelegd
+### Voorbeeld: drie bonnen met labels
 
-Al deze regels zijn alleen iets waard als ze op één plek staan waar iedereen bij kan. Kaartjes aan het stuur werken tot de dag dat er iemand ziek is en niemand weet wat er met fiets nummer negen aan de hand was.
+Neem 3 bonnen van een dinsdag. Bon 1: standaard beurt, 60 minuten, klaar donderdag. Bon 2: e-bike diagnose, 45 minuten, klaar morgen. Bon 3: band en binnenband, 15 minuten, klant wacht. Zonder labels zie je 3 fietsen. Met labels zie je meteen dat bon 3 nu moet, bon 2 naar je e-bike-specialist gaat en bon 1 tot woensdag kan wachten.
 
-Leg de klus daarom vast bij de klant en de fiets, niet bij de monteur. Wat er gevraagd is, wat er is toegezegd, welk onderdeel besteld is en wat er vorige keer aan diezelfde fiets is gedaan, hoort in een [crm voor fietsenmakers](/crm) te staan waar je hele team in kijkt. Dan is een collega overnemen geen reconstructie meer, en dan zie je bij de volgende beurt ook meteen wat er de vorige keer speelde.
+## Van labels naar een planbord
 
-Dat laatste is een stille winst. Een werkplaats die haar eigen geschiedenis kan teruglezen, schat de volgende klus beter in. Je vier vragen worden daardoor vanzelf nauwkeuriger, en je levertijden ook.
+Een label zegt wat voor klus het is. Een planbord zegt wie het vandaag doet. Zet per monteur een kolom en per dag het aantal beschikbare uren. Een monteur die 8 uur werkt, heeft bijvoorbeeld 6,5 uur voor klussen, de rest gaat op aan pauze, klantcontact en opruimen.
 
-## Wat het je oplevert
+### De verdeelregel in 3 stappen
 
-Het meest merkbare is dat de vragen ophouden. Je monteurs pakken zelf werk, jij blijft aan je eigen klus, en de ochtend heeft geen vier onderbrekingen meer. Dat is de tijd die je terugkrijgt.
+1. Filter op wie de soort klus minstens op het niveau uit de tabel heeft.
+2. Kies uit die groep wie vandaag de meeste uren vrij heeft.
+3. Is het een terugkomer, kies dan de monteur van de vorige keer als die ruimte heeft.
 
-Daaronder zit iets wat langer doorwerkt. Een zaak die zegt wanneer de fiets klaar is en het dan ook is, krijgt daar reacties op. Dat is precies het moment waarop het slim is om te vragen wat mensen ervan vonden, en dat werkt het best als het niet van je dagelijkse aandacht afhangt. Zaken die [automatisch reviews verzamelen als fietsenmaker](/reviews) koppelen dat verzoek aan de klaarmelding, dus aan het moment dat de klant net tevreden de deur uit is gefietst.
+Volg die regel op het bord en test hem in software. Een fiets die op een besteld onderdeel wacht, bezet ruimte in je werkplaats, niet de tijd van een monteur. Laat bij gewone klussen het volgende vrije teamlid in de juiste categorie de bon pakken. Hoe zo'n bord eruitziet en hoe je het op een scherm in de werkplaats zet, lees je bij [een digitaal planbord voor je fietswerkplaats](/blog/digitaal-planbord-fietswerkplaats).
 
-En de rest van je opvolging kan dezelfde route nemen. Zodra de toewijzing en de klaarmelding vastliggen, is de [automatische opvolging](/automatisering) na een maand of een seizoen een kwestie van er een stap achter zetten. De basis is er dan al.
+### Rekenvoorbeeld: drie monteurs, achttien klussen
 
-## Kort samengevat
+Rekenvoorbeeld voor een werkplaats met 3 monteurs die elk 6,5 uur klustijd hebben, samen 19,5 uur. Op woensdag staan er 18 klussen voor in totaal 17 uur. Daarvan zijn 4 e-bike diagnoses van 45 minuten, samen 3 uur, die alleen Sanne kan doen. Sanne krijgt die 4 plus 2 standaard beurten van 1 uur, samen 5 uur, en houdt 1,5 uur over voor spoed. Joost en Daan verdelen de overige 12 klussen van samen 12 uur. Dan is er aan het eind van de dag nog 2,5 uur ruimte voor de klant die om 14.00 uur binnenloopt met een lekke band. Zonder die rekensom zie je pas om 16.00 uur dat Sanne nog 2 e-bikes heeft liggen.
 
-Je bent de bottleneck omdat de toewijzing in je hoofd zit en nergens anders. Sorteer op wat een klus blokkeert in plaats van op hoe zwaar hij is, laat vier vragen bij de aanname de volgorde bepalen, en zet standaard geen naam maar een categorie op een klus. Uit die volgorde rolt een levertijd die je kunt waarmaken, en die bevestig je automatisch in plaats van hem te onthouden. Jij repareert, de planning hoort zichzelf te regelen.
+## Wat je bij montage en reparaties kunt automatiseren
 
-Wil je weten waar in jouw werkplaats de meeste tijd weglekt en welke stappen zich als eerste laten automatiseren? Vraag dan een [gratis AI-scan voor fietsenmakers](/gratis-scan) aan. We kijken samen naar je aanname, je toewijzing en je klaarmeldingen, en je zit nergens aan vast.
+Automatiseren betekent hier niet dat een computer gaat sleutelen. Het betekent dat het papierwerk rond de klus vanzelf gaat: de bon komt binnen met een label, wordt voorgesteld aan de juiste monteur, en de klant krijgt bericht zodra de status verandert.
 
-<div class="container"><div class="row justify-content-center"><div class="col-lg-10 col-xl-8 mx-auto"><p class="lees-ook my-5 px-4 py-3 rounded-3 fs-6 text-dark" style="background-color: rgba(193, 255, 114, 0.18);"><strong class="text-dark">Lees ook:</strong> <a href="/blog/kassasysteem-fietsenwinkel-pin-werkbon-voorraad" class="text-dark fw-semibold">Kassasysteem fietsenwinkel: pin, werkbon en voorraad in één</a> →</p></div></div></div>
+### Regels die een systeem kan volgen
+
+- Een aanvraag met een foutcode of het woord ‘accu’ krijgt het label e-bike diagnose.
+- Een nieuwe fiets uit de verkoop krijgt het label montage en een klaar-datum 2 werkdagen voor de afleverdatum.
+- Een bon die langer dan 1 dag op ‘wacht op onderdeel’ staat, gaat terug naar de bak en de klant krijgt een bericht.
+- Een klaar gemelde bon stuurt de klant een bericht dat de fiets opgehaald kan worden.
+
+Spreek met je leverancier af welke regels een aangepaste workflow kan volgen. Controleer met proefbonnen of een statuswijziging ook het juiste klantbericht oplevert.
+
+### Montage van nieuwe fietsen als eigen stroom
+
+In het voorjaar komt er naast de reparaties een tweede stroom binnen: nieuwe fietsen die uitgepakt, gemonteerd en afgesteld moeten worden voor de klant ze ophaalt. Laat die stroom niet door de reparaties heen lopen. Geef elke verkochte fiets bij de verkoop al een montagebon met de afleverdatum, en zet die bon 2 werkdagen eerder op het planbord bij een monteur met niveau 2 op montage. Vraag je leverancier of dit als regel in jouw inrichting kan.
+
+Stel: je verkoopt in maart 12 fietsen met een aflevering in dezelfde week. Met montage van 75 minuten per fiets is dat 15 uur werk. Zie je dat 1 week vooraf, dan verdeel je de 15 uur over 2 monteurs en 2 dagen, zodat de reparaties gewoon doorlopen. Zie je het pas op de dag zelf, dan schuiven er beurten door naar de week erna.
+
+### Wat de monteur zelf beslist
+
+Een systeem stelt voor, de werkplaats beslist. Spreek af dat een monteur een voorgestelde klus mag teruggeven met 1 zin uitleg, bijvoorbeeld ‘motor maakt geluid, eerst naar Sanne’. Die zinnen lees je aan het eind van de week terug. Komen er 3 keer dezelfde terug, dan klopt je label of je matrix niet en pas je hem aan.
+
+## Notities en historie per fiets
+
+Toewijzen wordt beter naarmate je meer weet over de fiets. Wie werkte er vorige keer aan, wat werd er vervangen, en wat zei de klant? Die informatie hoort niet in het hoofd van 1 monteur maar aan de fiets in je klantbestand. Vraag bij een [crm voor fietsenmakers](/crm) hoe je de eerdere werkbonnen en notities van iedere fiets terugvindt. Laat elke monteur een notitie toevoegen met naam en datum, zodat niemand de notitie van een collega overschrijft.
+
+### Voorbeeld: de terugkomer
+
+Stel: een klant komt na 3 weken terug omdat de achterderailleur weer overslaat. In de historie staat dat Joost toen de kabel verving en noteerde ‘pad licht verbogen, klant geadviseerd’. De bon gaat direct naar Joost, die meteen weet waar te kijken. Daan had eerst opnieuw kabel en afstelling gecontroleerd en was een half uur verder geweest voor hetzelfde inzicht. Daarom vraagt de balie bij elke terugkomer naar de eerdere bon, en laat de baliemedewerker de naam van de vorige monteur erbij noteren wanneer die in het klantoverzicht staat.
+
+## Spoed en uitloop opvangen
+
+Geen planning houdt een hele dag stand. Er komt altijd een lekke band van iemand die naar het werk moet, of een klus die 2 keer zo lang duurt als geschat. Plan daarom per dag 1 blok vrij, bijvoorbeeld 1 uur per monteur of 2 uur bij de monteur met de breedste matrix. Spoed gaat naar dat blok, niet naar wie toevallig het dichtst bij de deur staat.
+
+Label een aanvraag daarom al bij de intake als spoed of standaard, dan weet de werkplaats meteen welke fiets naar het vrije blok gaat.
+
+## Meten of de verdeling klopt
+
+Na 4 weken met labels en een verdeelregel wil je weten of het beter loopt. Kijk elke vrijdag naar 3 cijfers:
+
+1. **Aantal doorgeschoven bonnen.** Hoe vaak ging een klus halverwege naar een andere monteur?
+2. **Verschil tussen geschatte en echte tijd per soort klus.** Zit je bij e-bike diagnoses structureel 20 minuten te laag, pas dan je standaardtijd aan.
+3. **Uren per monteur.** Heeft 1 monteur elke dag 2 uur meer dan de rest, dan staan de anderen te laag in de matrix of krijgen ze te weinig kans om te leren.
+
+## Veelgestelde vragen
+
+### Moet ik software hebben om reparaties toe te wijzen?
+
+Een whiteboard met kolommen per monteur is een begin. Met 3 monteurs of wanneer je zelf regelmatig buiten de werkplaats bent, kan het helpen de werkverdeling ook digitaal te lezen. Probeer eerst één week dezelfde labels op het bord.
+
+### Wat als mijn monteurs het niet eens zijn met hun niveau?
+
+Laat monteurs hun niveau zelf aangeven. Laat bij twijfel de monteur een proefklus uitvoeren naast een collega op niveau 2. Spreek samen af welke controle nodig was en pas dan de matrix aan.
+
+### Hoe ga ik om met de montage van nieuwe fietsen in het voorjaar?
+
+Behandel montage als eigen soort klus met een eigen klaar-datum, gekoppeld aan de afleverdatum. Zo verdringt een stapel nieuwe fietsen de reparaties niet, en zie je vooraf of je een dag extra montage moet inplannen.
+
+### Krijgt dezelfde monteur dan altijd het saaie werk?
+
+Alleen als je verdeelregel dat toelaat. Houd in je matrix bij wie wat wil leren, en plan oefenklussen van het volgende niveau onder toezicht van een bevoegde collega.
+
+### Wat doe ik als mijn e-bike-specialist ziek is?
+
+Dan zie je in je matrix wie nog meer op het minimale niveau voor e-bike-diagnose staat. Staat er niemand, dan weet je ook dat: bel de klanten met een e-bike-bon dezelfde ochtend en geef een nieuwe datum. Zet het opleiden van een tweede persoon op dit soort klus dan bovenaan je lijst.
+
+## Zo begin je morgen
+
+1. **Avond 1:** maak je matrix met 6 tot 8 soorten klussen en vul hem met je team in.
+2. **Dag 1:** voeg op elke nieuwe werkbon het label soort klus en een geschatte tijd toe.
+3. **Week 1:** verdeel elke ochtend met de regel in 3 stappen en houd 1 vrij blok per dag aan.
+4. **Week 4:** bekijk je 3 cijfers en pas matrix en standaardtijden aan.
+
+Jij repareert, wij regelen de rest. Komen klanten via je website binnen met een klusvraag? Wil je weten hoe die site ervoor staat, vraag dan een [gratis ai scan voor fietsenmakers](/gratis-scan) aan.

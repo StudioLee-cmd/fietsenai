@@ -1,0 +1,18 @@
+{
+  "ai-telefonist-levertijd-fietsenmaker": {
+    "cover": "right",
+    "position": "left",
+    "quote": "inset",
+    "related": "after",
+    "summary": "first",
+    "table": "inline"
+  },
+  "intake-formulier-fietsenwinkel-website-velden": {
+    "cover": "last",
+    "position": "wide",
+    "quote": "wide",
+    "related": "after",
+    "summary": "first",
+    "table": "inline"
+  }
+}

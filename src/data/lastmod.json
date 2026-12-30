@@ -7,6 +7,10 @@
   "lastmod": "2026-11-15T15:58:13+01:00",
   "sha256": "9d4ffe54945690d3b46748b78e130a9a01723c069ed6a9210c0e172f743aeb36"
  },
+ "ai-telefonist-levertijd-fietsenmaker": {
+  "lastmod": "2026-12-30T06:34:18+00:00",
+  "sha256": "3193f78ec34d34294f7427f8220c177c8682b9bc409398ab5c043ec9ad40ef49"
+ },
  "ai-telefonist-trainen-fietsenwinkel": {
   "lastmod": "2026-11-15T15:58:13+01:00",
   "sha256": "498021314ed9e765db3d02de239efaaf90be56252ee92662575b30ba15e8ee57"
@@ -215,6 +219,10 @@
   "lastmod": "2026-11-15T15:58:13+01:00",
   "sha256": "d07f9b312bc48eb6dd47e33d3ec874b94858b02828bb4d33baab998c8560eedd"
  },
+ "intake-formulier-fietsenwinkel-website-velden": {
+  "lastmod": "2026-12-30T06:34:18+00:00",
+  "sha256": "60fc8dc0b8521c55a0448225957eec0d774cd9d193759cafcb2e93680a05cc36"
+ },
  "kassasysteem-fietsenwinkel-pin-werkbon-voorraad": {
   "lastmod": "2026-11-15T15:58:13+01:00",
   "sha256": "97439577c4edc835c6aa6205c0aaddc3fd81563fd053787fce17270f6c665abf"
@@ -304,7 +312,7 @@
   "sha256": "8c10a14af94e0fc66b58259bbe1f1768d9fc973f014194b528e6b2276b9e9ce5"
  },
  "reparaties-toewijzen-juiste-monteur-fietsenmaker": {
-  "lastmod": "2026-12-28T02:56:49+00:00",
+  "lastmod": "2026-12-28T03:56:54+01:00",
   "sha256": "ffbfaf064e7428b86f91dc0554714b7a1567703254f426ebfd800530fa4b648c"
  },
  "review-hardware-fietsenmaker-nfc-qr-sticker": {
